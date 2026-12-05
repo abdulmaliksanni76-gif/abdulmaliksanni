@@ -76,7 +76,7 @@ export default function ContactPage() {
 
   return (
     <>
-      <PageIntro eyebrow="Contact" title={<>Tell me what you’d like to <em>make easier.</em></>} note="Open to freelance projects & junior roles">
+      <PageIntro eyebrow="Contact" title={<>Tell me what you’d like to <em>make easier.</em></>} note="Open to freelance projects and collaborations">
         <p>Have a website in mind, an app idea, or a role you think could be a good fit? I’d be happy to hear what you’re working on.</p>
       </PageIntro>
 

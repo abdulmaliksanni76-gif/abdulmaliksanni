@@ -18,7 +18,7 @@ export default function HomePage() {
             <Link className="button button-outline" to="/contact">Let’s talk <LuArrowRight aria-hidden="true" /></Link>
           </div>
           <div className="hero-caption">
-            <span className="availability-dot" /> Open to freelance projects and junior developer roles
+            <span className="availability-dot" /> Open to freelance projects and new opportunities
           </div>
         </Reveal>
 
